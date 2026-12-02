@@ -1,0 +1,28 @@
+[project]
+name = "cloudinary-uploader"
+version = "0.1.0"
+description = "Standalone CLI and Python library for uploading and managing media assets on Cloudinary"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "cloudinary>=1.44.1",
+]
+
+[project.scripts]
+cloudinary-uploader = "cloudinary_uploader.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cloudinary_uploader"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
