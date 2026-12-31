@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Selected
+    Selected --> Prepared : Expand paths
+    Prepared --> Sending : Upload file
+    Sending --> Stored : API accepts
+    Sending --> Failed : API error
+    Stored --> Reported : Build delivery URL
+    Failed --> Reported : Record batch error

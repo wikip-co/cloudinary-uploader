@@ -1,5 +1,7 @@
 # cloudinary-uploader
 
+[Architecture, commands, modules and behavior diagrams](docs/diagrams/README.md)
+
 Standalone CLI and Python library for uploading, inspecting, listing, downloading, and deleting media assets on Cloudinary, with structured JSON output and concurrent batch upload support.
 
 ## Installation
