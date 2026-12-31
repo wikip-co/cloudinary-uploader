@@ -1,5 +1,7 @@
 # cloudinary-uploader
 
+[Component guide](lat.md/lat.md) · [Research handbook](https://wikip-co.github.io/wikip-research-project/)
+
 [Architecture, commands, modules and behavior diagrams](docs/diagrams/README.md)
 
 Standalone CLI and Python library for uploading, inspecting, listing, downloading, and deleting media assets on Cloudinary, with structured JSON output and concurrent batch upload support.
