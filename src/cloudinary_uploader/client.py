@@ -166,6 +166,7 @@ def validate_delivery_url(url: str | None, *, timeout: float = 10.0) -> bool:
         return False
 
 
+# @lat: [[lat.md/operation#Track a media delivery]]
 class CloudinaryClient:
     """Typed, standalone client for Cloudinary media asset management."""
 
