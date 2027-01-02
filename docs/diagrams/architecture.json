@@ -29,27 +29,27 @@
   "nodes": [
     {
       "id": "n0",
-      "label": "Files and directories",
+      "label": "Local media inputs",
       "icon": "digitalocean.storage.Folder",
-      "description": "Source media"
+      "description": "Optional standalone media"
     },
     {
       "id": "n1",
       "label": "Environment config",
       "icon": "azure.general.Gear",
-      "description": "Resolve account settings"
+      "description": "CLOUDINARY_URL or env vars"
     },
     {
       "id": "n2",
-      "label": "Input expansion",
+      "label": "Single vs. batch router",
       "icon": "custom.workflow.Collectors",
-      "description": "Collect upload paths"
+      "description": "Single --public-id or batch"
     },
     {
       "id": "n3",
-      "label": "Cloudinary client",
+      "label": "CloudinaryClient",
       "icon": "programming.language.Python",
-      "description": "Prepare API requests"
+      "description": "Optional check & upload"
     },
     {
       "id": "n4",
@@ -59,21 +59,21 @@
     },
     {
       "id": "n5",
-      "label": "Admin operations",
+      "label": "Admin & download APIs",
       "icon": "digitalocean.network.Domain",
-      "description": "Inspect and manage"
+      "description": "exists, info, list, delete"
     },
     {
       "id": "n6",
-      "label": "Asset metadata",
+      "label": "JSON result envelope",
       "icon": "custom.workflow.Json",
-      "description": "IDs and resource types"
+      "description": "IDs and per-file outcomes"
     },
     {
       "id": "n7",
       "label": "Delivery URL",
       "icon": "digitalocean.network.Domain",
-      "description": "Address a hosted asset"
+      "description": "Optional --validate-url HEAD"
     }
   ],
   "edges": [

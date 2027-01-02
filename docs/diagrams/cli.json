@@ -31,55 +31,55 @@
       "id": "n0",
       "label": "cloudinary-uploader",
       "icon": "programming.language.Bash",
-      "description": "Choose a media task"
+      "description": "Standalone media CLI"
     },
     {
       "id": "n1",
-      "label": "upload",
+      "label": "upload <file>",
       "icon": "saas.media.Cloudinary",
-      "description": "Send local assets"
+      "description": "Supports --public-id & --check-exists"
     },
     {
       "id": "n2",
-      "label": "exists · info · list",
-      "icon": "azure.general.Search",
-      "description": "Inspect hosted media"
+      "label": "upload <dirs/files>",
+      "icon": "custom.workflow.Collectors",
+      "description": "Batch only (no --public-id)"
     },
     {
       "id": "n3",
-      "label": "download",
-      "icon": "digitalocean.network.Domain",
-      "description": "Retrieve an asset"
+      "label": "exists · info · list",
+      "icon": "azure.general.Search",
+      "description": "Read-only asset queries"
     },
     {
       "id": "n4",
-      "label": "delete",
-      "icon": "azure.general.GlobeSuccess",
-      "description": "Remove a remote asset"
+      "label": "download",
+      "icon": "digitalocean.network.Domain",
+      "description": "Atomic local download"
     },
     {
       "id": "n5",
-      "label": "Batch results",
-      "icon": "custom.workflow.Json",
-      "description": "Per-file outcomes"
+      "label": "delete",
+      "icon": "azure.general.GlobeSuccess",
+      "description": "Remove remote asset"
     },
     {
       "id": "n6",
-      "label": "Remote metadata",
-      "icon": "programming.flowchart.Document",
-      "description": "Inspect identifiers"
+      "label": "Upload JSON result",
+      "icon": "custom.workflow.Json",
+      "description": "Delivery URL or batch items"
     },
     {
       "id": "n7",
-      "label": "Local files",
-      "icon": "digitalocean.storage.Folder",
-      "description": "Download destination"
+      "label": "Remote metadata",
+      "icon": "programming.flowchart.Document",
+      "description": "IDs, transforms, cursors"
     },
     {
       "id": "n8",
-      "label": "Deletion result",
-      "icon": "programming.flowchart.Document",
-      "description": "Confirm API response"
+      "label": "Local files",
+      "icon": "digitalocean.storage.Folder",
+      "description": "Sanitized destination"
     }
   ],
   "edges": [
@@ -100,8 +100,12 @@
       "to": "n4"
     },
     {
-      "from": "n1",
+      "from": "n0",
       "to": "n5"
+    },
+    {
+      "from": "n1",
+      "to": "n6"
     },
     {
       "from": "n2",
@@ -114,6 +118,10 @@
     {
       "from": "n4",
       "to": "n8"
+    },
+    {
+      "from": "n5",
+      "to": "n7"
     }
   ],
   "wrap_width": 26,

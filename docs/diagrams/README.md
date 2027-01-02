@@ -1,8 +1,8 @@
 # cloudinary-uploader diagrams
 
-Local path expansion and asset identifiers precede delivery. Listing and deleting use separate operations.
+Optional standalone media utility outside the automated research pipeline. Single-file uploads support `--public-id` with `--check-exists`; batch and directory uploads expand paths concurrently without `--public-id`.
 
-[Source entry point](../../src/cloudinary_uploader/client.py) · [Research atlas](https://wikip-co.github.io/wikip-research-project/architecture/) · Reviewed December 31, 2026
+[Source entry point](../../src/cloudinary_uploader/client.py) · [Research atlas](https://wikip-co.github.io/wikip-research-project/architecture/) · Reviewed January 2, 2027
 
 [Architecture](#architecture) · [Flowchart](#flowchart) · [State machine](#state-machine) · [CLI architecture](#cli-architecture) · [Module map](#module-map) · [Checked statechart](#checked-statechart)
 
